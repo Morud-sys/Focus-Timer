@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pomodoro Study Time</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🍅 Focus Timer 🍅</h1>
+
+    <div class="main">
+        <!-- Left side: cute cat -->
+        <div class="left">
+            <img src="Study cat.gif" alt="Studying Cat" class="cat">
+        </div>
+
+        <!-- Right side: timer window -->
+        <div class="right" id="startScreen">
+            <input type="text" id="username" placeholder="Enter your name" class="nameInput">
+            <select id="focusTime" class="timeSelect">
+                <option value="20">20 minutes</option>
+                <option value="30">30 minutes</option>
+                <option value="40">40 minutes</option>
+                <option value="60">60 minutes</option>
+            </select>
+            
+            <button id="startButton" class="startBtn">Start</button>
+        </div>
+
+        <div class="right" id="timerScreen" style="display:none;">
+            <div class="timerWindow">
+                <h2 id="greeting"></h2>
+                <div class="countdown" id="countdown">00:00</div>
+                <div class="timerButtons">
+                    <button id="pauseButton">Pause</button>
+                    <button id="restartButton">Restart</button>
+                </div>
+                <div class="message" id="timerMessage"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

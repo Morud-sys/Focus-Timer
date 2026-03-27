@@ -1,0 +1,142 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #f7eacd; /* soft pastel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    width: 1200px;
+    height: 400px;
+}
+
+h1 {
+    color: #f28b82;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Left cat image */
+.left .cat {
+    width: 400px;
+    height: auto;
+    margin-right: 50px;
+
+}
+
+/* Right timer window */
+.right {
+    background-color: #fcf59b;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 6px 6px 15px rgba(0,0,0,0.15);
+    width: 430px;
+    height: 280px;
+    text-align: center;
+}
+
+input.nameInput{
+    width:400px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+}
+
+select.timeSelect {
+    width: 433px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+}
+
+.startBtn {
+    background-color: #ffaaa5;
+    border: none;
+    padding: 0.6rem 1rem;
+    margin-top: 0.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+   float: left;
+}
+
+.startBtn:hover {
+    background-color: #ff8b94;
+}
+
+/* Timer screen styling */
+.timerWindow h2 {
+    font-size: 1rem;
+    color: #6c4f4f;
+    margin-bottom: 1rem;
+}
+
+.countdown {
+    font-size: 100px;
+    font-weight: bold;
+    color: #4e342e;
+    margin-bottom: 1rem;
+}
+
+.timerButtons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 0.5rem;
+   
+}
+
+.timerButtons button {
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+   
+}
+
+#pauseButton {
+    background-color: #6c5b7b;
+    color: white;
+}
+
+#pauseButton:hover {
+    background-color: #4a3c65;
+    width: 70px;
+}
+
+#restartButton {
+    background-color: white;
+    border: 2px solid #6c5b7b;
+}
+
+#restartButton:hover {
+    background-color: #eae0f2;
+}
+
+.message {
+    font-size: 0.9rem;
+    color: #6c5b7b;
+    margin-top: 0.5rem;
+}
+
+#greeting{
+    font-size: 1.2rem;
+    color: #6c4f4f;
+    margin-bottom: 1rem;
+}
+
