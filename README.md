@@ -19,7 +19,7 @@ You only need a modern web browser (Chrome, Edge, Safari, Firefox).
 ### Installation / Local Setup
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+  https://morud-sys.github.io/Focus-Timer/
    ```
 2. Navigate into the project folder:
    ```bash
