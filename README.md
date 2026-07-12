@@ -1,11 +1,11 @@
-# 📝 My To-Do Application
+# ⏱️ Focus Timer 
 
-A clean, responsive web application designed to help users track tasks, manage daily goals, and increase productivity.
+A minimalist, browser-based Pomodoro/Focus Timer designed to improve productivity, reduce distractions, and encourage healthy work intervals.
 
 ## 🚀 Features
-- **Add & Delete Tasks:** Easily input new items and remove completed ones.
-- **Task Status:** Toggle interactive checkboxes to mark items as complete.
-- **Local Persistence:** Saves data locally so lists remain intact after page refreshes.
+- **Adjustable Intervals:** Easily switch between deep focus and short break modes.
+- **Visual Countdown:** Clean digital clock displaying minutes and seconds remaining.
+- **Audio Alerts:** Notification sound to alert you exactly when your session finishes.
 
 ## 🛠️ Tech Stack
 - **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
@@ -19,4 +19,10 @@ You only need a modern web browser (Chrome, Edge, Safari, Firefox).
 ### Installation / Local Setup
 1. Clone this repository:
    ```bash
-   git clone 
+   git clone https://github.com
+   ```
+2. Navigate into the project folder:
+   ```bash
+   cd Focus-Timer
+   ```
+3. Open `index.html` in your web browser to run it locally.
